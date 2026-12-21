@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUX Lab | ShareHaus LUXのアプリ置き場</title>
+<meta name="description" content="放課後ドーナツ部、キャラQRメーカーなど、ShareHaus LUXのゲームやツールをまとめたポータルページです。">
+<meta property="og:title" content="LUX Lab">
+<meta property="og:description" content="ShareHaus LUXのゲームやツールをまとめたポータルページです。">
+<meta property="og:image" content="assets/og-luxlab.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-badge">ゲーム / ツール ポータル</p>
+    <h1>LUX <span class="accent">Lab</span></h1>
+    <p class="hero-sub">ShareHaus LUXのアプリ置き場。<br>ゲームやツールを、ここで色々作って試しています。</p>
+    <div class="hero-meta">
+      <span id="stat-live"></span>
+      <span id="stat-soon"></span>
+      <a href="https://x.com/_honokaAI" target="_blank" rel="noreferrer">X @_honokaAI</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <nav class="filters" id="filters">
+    <button data-filter="all" class="active">すべて</button>
+    <button data-filter="game">ゲーム</button>
+    <button data-filter="tool">ツール</button>
+    <button data-filter="live">公開中</button>
+  </nav>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="news">
+    <h2>お知らせ</h2>
+    <ul id="news-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>© LUX Lab / ShareHaus LUX</p>
+  <p><a href="https://x.com/_honokaAI" target="_blank" rel="noreferrer">X @_honokaAI</a></p>
+</footer>
+
+<script src="apps.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
